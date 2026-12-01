@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "program": "NB-708",
+      "rev": 1,
+      "known": 1,
+      "effective": 2,
+      "action": "publish",
+      "text": "桥北 供水 维修"
+    },
+    {
+      "program": "NB-708",
+      "rev": 2,
+      "known": 4,
+      "effective": 4,
+      "action": "publish",
+      "text": "桥南 供水 检修"
+    },
+    {
+      "program": "NB-708",
+      "rev": 3,
+      "known": 12,
+      "effective": 6,
+      "action": "withdraw",
+      "text": ""
+    },
+    {
+      "program": "NB-721",
+      "rev": 1,
+      "known": 2,
+      "effective": 3,
+      "action": "publish",
+      "text": "供水 通报 供水"
+    },
+    {
+      "program": "NB-733",
+      "rev": 1,
+      "known": 8,
+      "effective": 8,
+      "action": "publish",
+      "text": "道路 通行"
+    }
+  ],
+  "as_of": 9,
+  "stop_terms": [
+    "通报"
+  ],
+  "must_retain": [
+    "供水",
+    "检修"
+  ],
+  "required_programs": [
+    "NB-708",
+    "NB-721"
+  ],
+  "minimum_documents": 2
+}
